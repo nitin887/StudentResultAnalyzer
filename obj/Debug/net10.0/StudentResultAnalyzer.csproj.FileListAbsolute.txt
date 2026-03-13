@@ -1,0 +1,15 @@
+/home/nitin/C# projects/StudentResultAnalyzer/obj/Debug/net10.0/StudentResultAnalyzer.GeneratedMSBuildEditorConfig.editorconfig
+/home/nitin/C# projects/StudentResultAnalyzer/obj/Debug/net10.0/StudentResultAnalyzer.AssemblyInfoInputs.cache
+/home/nitin/C# projects/StudentResultAnalyzer/obj/Debug/net10.0/StudentResultAnalyzer.AssemblyInfo.cs
+/home/nitin/C# projects/StudentResultAnalyzer/obj/Debug/net10.0/StudentResultAnalyzer.csproj.CoreCompileInputs.cache
+/home/nitin/C# projects/StudentResultAnalyzer/obj/Debug/net10.0/StudentResultAnalyzer.sourcelink.json
+/home/nitin/C# projects/StudentResultAnalyzer/bin/Debug/net10.0/StudentResultAnalyzer
+/home/nitin/C# projects/StudentResultAnalyzer/bin/Debug/net10.0/StudentResultAnalyzer.deps.json
+/home/nitin/C# projects/StudentResultAnalyzer/bin/Debug/net10.0/StudentResultAnalyzer.runtimeconfig.json
+/home/nitin/C# projects/StudentResultAnalyzer/bin/Debug/net10.0/StudentResultAnalyzer.dll
+/home/nitin/C# projects/StudentResultAnalyzer/bin/Debug/net10.0/StudentResultAnalyzer.pdb
+/home/nitin/C# projects/StudentResultAnalyzer/obj/Debug/net10.0/StudentResultAnalyzer.dll
+/home/nitin/C# projects/StudentResultAnalyzer/obj/Debug/net10.0/refint/StudentResultAnalyzer.dll
+/home/nitin/C# projects/StudentResultAnalyzer/obj/Debug/net10.0/StudentResultAnalyzer.pdb
+/home/nitin/C# projects/StudentResultAnalyzer/obj/Debug/net10.0/StudentResultAnalyzer.genruntimeconfig.cache
+/home/nitin/C# projects/StudentResultAnalyzer/obj/Debug/net10.0/ref/StudentResultAnalyzer.dll
